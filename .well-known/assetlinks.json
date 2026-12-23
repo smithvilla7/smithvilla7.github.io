@@ -1,14 +1,14 @@
 [
- {
-  "relation": [
-   "delegate_permission/common.handle_all_urls"
-  ],
-  "target": {
-   "namespace": "android_app",
-   "package_name": "com.wifirescue.app",
-   "sha256_cert_fingerprints": [
-    "08:05:34:D2:46:A5:92:1C:BE:AD:B0:A1:DF:6F:FC:66:EC:A5:49:6A:A0:1D:53:59:CB:14:8A:30:BB:C5:D4:E4"
-   ]
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.wifirescue.app",
+      "sha256_cert_fingerprints": [
+        "A8:88:DB:CB:8C:AF:A5:4B:C2:D1:E5:D6:43:6D:74:30:2C:14:53:A9:09:B6:29:A3:17:09:30:6B:8E:70:08:0C"
+      ]
+    }
   }
- }
 ]
