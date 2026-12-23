@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "D5HT2AY438.com.wifirescue.app"
+        ],
+        "components": [
+          {
+            "/": "/wifi-rescue/join*",
+            "comment": "Family QR code of WiFi Rescue"
+          }
+        ]
+      }
+    ]
+  }
+}
