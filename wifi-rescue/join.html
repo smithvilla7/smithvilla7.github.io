@@ -33,11 +33,14 @@ p{margin:0 0 12px;overflow-wrap:anywhere}a{color:#1b2f6b}.m{color:#55607a}.app{d
 <script>
 function show(){
   // The part after # is never sent to a server.
-  var c=location.hash.slice(1).toUpperCase().replace(/[^2-9A-HJKMNP-Z]/g,'');
+  // House code, then a dot and where the first phone is on the Wi-Fi.
+  var h=location.hash.slice(1).split('.');
+  var c=h[0].toUpperCase().replace(/[^2-9A-HJKMNP-Z]/g,'');
+  var near=/^[0-9a-f]{8}$/i.test(h[1]||'')?'.'+h[1]:'';
   var ok=c.length===10;
   document.getElementById('yes').hidden=document.getElementById('typed').hidden=!ok;
   document.getElementById('no').hidden=ok;
-  if(ok){document.getElementById('code').textContent=c.slice(0,5)+'-'+c.slice(5);document.getElementById('open').href='wifirescue://join/'+c}
+  if(ok){document.getElementById('code').textContent=c.slice(0,5)+'-'+c.slice(5);document.getElementById('open').href='wifirescue://join/'+c+near}
 }
 addEventListener('hashchange',show);show();
 </script>
